@@ -1,0 +1,14 @@
+AI Learning Lab Data Analysis Report
+==================================
+Total records: 15
+
+Course distribution:
+- Data Science: 5
+- Machine Learning: 5
+- Python Basics: 5
+
+Average scores:
+- study hours: 5.8
+- quiz score: 80.57
+- assignment score: 83.4
+- final exam score: 81.6

@@ -1,0 +1,16 @@
+student_id,course,study_hours,quiz_score,assignment_score,final_exam_score
+S001,Python Basics,5,78,82,80
+S002,Data Science,7,88,90,91
+S003,Machine Learning,6,75,79,77
+S004,Python Basics,4,69,72,70
+S005,Data Science,8,92,95,94
+S006,Machine Learning,5,81,83,82
+S007,Python Basics,6,85,88,86
+S008,Data Science,7,76,80,78
+S009,Machine Learning,4,71,74,73
+S010,Python Basics,5,,84,81
+S011,Data Science,6,86,89,
+S012,Machine Learning,7,90,92,91
+S013,Python Basics,,73,75,74
+S014,Data Science,5,80,82,81
+S015,Machine Learning,6,84,86,85
